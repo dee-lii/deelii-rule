@@ -1,6 +1,6 @@
 # AI 平台合并规则集（classical 格式）
 # 来源: meta-rules-dat(openai, google-gemini, xai, groq, anthropic, perplexity, poe, github-copilot, cursor, jetbrains-ai, windsurf, trae, manus) + ACL4SSR AI.list
-# 共 180 条
+# 共 181 条
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -161,6 +161,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
